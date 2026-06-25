@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Weather Intelligence App featuring real-time city weather searches, 7-day forecasts, and smart recommendations based on current meteorological conditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
